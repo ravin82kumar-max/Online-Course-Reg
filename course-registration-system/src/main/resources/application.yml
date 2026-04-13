@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: course-registration-system
+  datasource:
+    url: jdbc:postgresql://localhost:5432/course_register
+    username: postgres
+    password: Ravin@2006
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    properties:
+      hibernate:
+        format_sql: true
+  jackson:
+    default-property-inclusion: non_null
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+logging:
+  level:
+    root: INFO
+    com.onlinecourse: DEBUG
+
+jwt:
+  secret: mySecretKeyForJWTTokenGenerationInOnlineCourseRegistrationSystem2024
+  expiration: 86400000
